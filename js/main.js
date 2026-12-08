@@ -1,10 +1,10 @@
 document.documentElement.classList.add('js');
 const PHONE = '918840583727';
-const generalMessage = 'Hello Destin Studios! I want to discuss a website project.';
+const generalMessage = 'Hello DestiQora! I want to discuss a website project.';
 function waUrl(message){return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;}
 function openWhatsApp(message){window.open(waUrl(message),'_blank','noopener,noreferrer');}
 function planMessage(name, price, features){
- return `Hello Destin Studios! I am interested in the ${name} website package (${price}). Included features: ${features}. I would like to discuss the included features, my business requirements, final pricing and delivery timeline. Please guide me through the next steps.`;
+ return `Hello DestiQora! I am interested in the ${name} website package (${price}). Included features: ${features}. I would like to discuss the included features, my business requirements, final pricing and delivery timeline. Please guide me through the next steps.`;
 }
 document.querySelectorAll('[data-wa]').forEach(el=>{
  const message=el.dataset.wa || generalMessage;
@@ -40,7 +40,7 @@ if(contactForm){
   if(!contactForm.reportValidity())return;
   const data=new FormData(contactForm);
   const message=[
-   'Hello Destin Studios! I would like to discuss a website project.',
+   'Hello DestiQora! I would like to discuss a website project.',
    `Name: ${data.get('name')}`,
    `Business name: ${data.get('business')||'Not provided'}`,
    `Email: ${data.get('email')}`,
